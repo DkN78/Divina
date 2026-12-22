@@ -1,0 +1,43 @@
+{
+  "pizza_du_moment": {
+    "actif": true,
+    "nom": "Chèvre miel",
+    "description": "Crème fraîche, mozzarella, chèvre, miel",
+    "prix": 13.5
+  },
+  "message": "",
+  "pizzas": [
+    {"nom":"Margherita","base":"tomate","ingredients":"Tomate, mozzarella","prix":10,"dispo":true},
+    {"nom":"Regina","base":"tomate","ingredients":"Tomate, mozzarella, jambon, champignons","prix":12.5,"dispo":true},
+    {"nom":"4 Saisons","base":"tomate","ingredients":"Tomate, mozzarella, artichauts, champignons, poivrons, olives","prix":13.5,"dispo":true},
+    {"nom":"4 Fromages","base":"tomate","ingredients":"Tomate, mozzarella, gorgonzola, chèvre, camembert","prix":14,"dispo":true},
+    {"nom":"Sardena","base":"tomate","ingredients":"Tomate, mozzarella, anchois, câpres","prix":12,"dispo":true},
+    {"nom":"Orientale","base":"tomate","ingredients":"Tomate, mozzarella, œuf, merguez, poivrons, olives","prix":13.5,"dispo":true},
+    {"nom":"Napolitaine","base":"tomate","ingredients":"Tomate, mozzarella di bufala, basilic frais, filet d'huile d'olive","prix":13.5,"dispo":true},
+    {"nom":"Campagnarde","base":"tomate","ingredients":"Tomate, mozzarella, lardons, œuf, crème fraîche","prix":13.5,"dispo":true},
+    {"nom":"Toscane","base":"tomate","ingredients":"Tomate, mozzarella, viande hachée, œuf, crème fraîche","prix":14,"dispo":true},
+    {"nom":"Sicilienne","base":"tomate","ingredients":"Tomate, mozzarella, chèvre, champignons, tomates cerises, pesto frais","prix":14,"dispo":true},
+    {"nom":"Végétarienne","base":"tomate","ingredients":"Tomate, mozzarella, aubergines, pesto frais, poivrons, œuf","prix":13,"dispo":true},
+    {"nom":"Palerme","base":"tomate","ingredients":"Tomate, jambon italien, copeaux de parmigiano, basilic frais, filet d'huile d'olive","prix":14.5,"dispo":true},
+    {"nom":"La Divina","base":"tomate","ingredients":"Tomate, mozzarella, chorizo, échalote, œuf, crème fraîche","prix":14,"dispo":true},
+    {"nom":"Tonata","base":"tomate","ingredients":"Tomate, mozzarella, thon, olives, œuf, crème fraîche","prix":13,"dispo":true},
+    {"nom":"Calzone","base":"tomate","ingredients":"Tomate, mozzarella, jambon, œuf","prix":12.5,"dispo":true},
+    {"nom":"Venezia","base":"tomate","ingredients":"Tomate, mozzarella, viande hachée, merguez, chorizo, œuf","prix":16,"dispo":true},
+    {"nom":"Roma","base":"tomate","ingredients":"Tomate, burrata, roquette, tomates cerises, huile d'olive, balsamique","prix":15,"dispo":true},
+    {"nom":"Parma Verde","base":"tomate","ingredients":"Tomate, roquette, burrata, tomates cerises, jambon de Parme, parmigiano, huile d'olive, balsamique","prix":17,"dispo":true},
+    {"nom":"Saumon","base":"creme","ingredients":"Crème fraîche, mozzarella, saumon","prix":14.5,"dispo":true},
+    {"nom":"Tartiflette","base":"creme","ingredients":"Crème fraîche, oignons, lardons, pommes de terre, reblochon","prix":15,"dispo":true},
+    {"nom":"Chèvre miel","base":"creme","ingredients":"Crème fraîche, mozzarella, chèvre, miel","prix":13.5,"dispo":true},
+    {"nom":"Fermière","base":"creme","ingredients":"Crème fraîche, mozzarella, poulet, curry, oignons, poivrons","prix":14.5,"dispo":true},
+    {"nom":"Truffe","base":"creme","ingredients":"Crème fraîche, mozzarella, crème de truffe, basilic frais, champignons","prix":14.5,"dispo":true},
+    {"nom":"Milano","base":"creme","ingredients":"Crème fraîche, mozzarella, poulet, chèvre, olives","prix":15,"dispo":true}
+  ],
+  "extras": [
+    {"nom":"Suppléments à 1,50 €","detail":"Œuf, légumes suivant arrivage"},
+    {"nom":"Suppléments à 2,50 €","detail":"Viande, fromage, saumon, thon, jambon italien"},
+    {"nom":"Boissons","detail":"À partir de 1,00 €"},
+    {"nom":"Bières","detail":"À partir de 3,50 €"},
+    {"nom":"Vins italiens","detail":"À partir de 10,00 €"},
+    {"nom":"Desserts variés","detail":"Suivant arrivage"}
+  ]
+}
