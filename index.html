@@ -16,6 +16,9 @@ body{margin:0;background:var(--nuit);color:var(--blanc);font:17px/1.55 var(--tex
 .tri{height:10px;background:linear-gradient(90deg,var(--vert) 33%,var(--blanc) 33% 66%,var(--rouge) 66%)}
 header{padding:44px 20px 36px;text-align:center;max-width:720px;margin:0 auto}
 h1 img{display:block;margin:0 auto;width:min(260px,70%);height:auto;background:#fff;border:4px solid var(--blanc);border-radius:16px}
+.presentation{margin:0 0 32px}
+.presentation h2{font:400 2rem var(--slab);margin:0 0 12px}
+.presentation p{margin:0 0 14px;max-width:62ch}
 .facade{display:block;width:100%;height:auto;border:4px solid var(--kraft);border-radius:4px;margin:0 0 28px}
 h1{font:400 clamp(3rem,13vw,5.5rem)/.95 var(--slab);margin:0;color:var(--blanc);text-shadow:4px 4px 0 var(--rouge)}
 header p{margin:18px 0 0;font-size:1.1rem}
@@ -59,7 +62,13 @@ footer{text-align:center;padding:10px 16px 30px;font-size:.9rem;opacity:.8}
   <nav><a href="#carte">La carte</a><a href="#infos">Horaires et accès</a></nav>
 </header>
 <main>
-  <img class="facade" src="images/facade.jpg" alt="La façade de la pizzeria La Divina à Chevreuse" width="861" height="646">
+  <img class="facade" src="images/facade.jpg" alt="La façade de la pizzeria La Divina à Chevreuse" width="700" height="525">
+  <section class="presentation" id="pizzeria">
+    <h2>La pizzeria</h2>
+    <p><strong>Envie d'une vraie pizza artisanale cuite au feu de bois ? Bienvenue à La Divina !</strong></p>
+    <p>Face à la célèbre crêperie Cavrosa, La Divina vous propose depuis plusieurs années des pizzas authentiques, préparées avec soin et cuites au feu de bois, dans la pure tradition italienne.</p>
+    <p>David, passionné par son métier, vous accueille avec le sourire et partage son savoir-faire artisanal, pour le plus grand plaisir de vos papilles. Installez-vous confortablement sur notre terrasse conviviale, ou emportez vos pizzas faites maison pour en profiter chez vous.</p>
+  </section>
   <div id="annonce"></div>
   <div id="moment"></div>
   <div id="carte" class="carte"><p>Chargement de la carte…</p></div>
