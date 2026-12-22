@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>La Divina | Pizzas au feu de bois à emporter, Chevreuse</title>
+<meta name="description" content="Pizzas artisanales cuites au feu de bois, à emporter ou sur place en terrasse, à Chevreuse (78). Carte, horaires et téléphone : 06 58 45 17 99.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Mulish:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--nuit:#16241e;--kraft:#e6d3b1;--encre:#2b1d12;--rouge:#c4202b;--vert:#1e8a4b;--blanc:#fbf6ea;--slab:"Alfa Slab One",Georgia,serif;--texte:"Mulish",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:var(--nuit);color:var(--blanc);font:17px/1.55 var(--texte);padding-bottom:84px}
+.tri{height:10px;background:linear-gradient(90deg,var(--vert) 33%,var(--blanc) 33% 66%,var(--rouge) 66%)}
+header{padding:44px 20px 36px;text-align:center;max-width:720px;margin:0 auto}
+h1 img{display:block;margin:0 auto;width:min(260px,70%);height:auto;background:#fff;border:4px solid var(--blanc);border-radius:16px}
+.facade{display:block;width:100%;height:auto;border:4px solid var(--kraft);border-radius:4px;margin:0 0 28px}
+h1{font:400 clamp(3rem,13vw,5.5rem)/.95 var(--slab);margin:0;color:var(--blanc);text-shadow:4px 4px 0 var(--rouge)}
+header p{margin:18px 0 0;font-size:1.1rem}
+nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+nav a{color:var(--blanc);border:2px solid var(--blanc);border-radius:999px;padding:8px 18px;text-decoration:none;font-weight:700}
+nav a:focus-visible,.call:focus-visible{outline:3px solid #ffd54a;outline-offset:3px}
+main{max-width:760px;margin:0 auto;padding:0 16px}
+.moment{background:var(--rouge);border:3px dashed var(--blanc);border-radius:6px;padding:20px;margin:0 0 28px;text-align:center}
+.moment h2{margin:0;font:400 1rem var(--texte);font-weight:700}
+.moment strong{display:block;font:400 2rem/1.1 var(--slab);margin:6px 0}
+.moment .prix{font:400 1.5rem var(--slab)}
+.annonce{background:var(--blanc);color:var(--encre);border-left:8px solid var(--vert);padding:12px 16px;margin:0 0 28px;font-weight:700}
+.carte{background:var(--kraft);color:var(--encre);border-radius:4px;padding:8px 20px 28px;box-shadow:0 0 0 4px var(--nuit),0 0 0 6px var(--kraft)}
+.carte h2{font:400 1.8rem var(--slab);margin:28px 0 4px;color:var(--vert)}
+.carte h2.creme{color:var(--rouge)}
+.carte .sous{margin:0 0 6px;font-style:italic}
+.pizza{display:grid;grid-template-columns:1fr auto;gap:0 14px;padding:12px 0;border-bottom:2px solid var(--rouge)}
+.pizza h3{margin:0;font-size:1.1rem}
+.pizza .p{font:400 1.15rem var(--slab);white-space:nowrap}
+.pizza p{grid-column:1/-1;margin:2px 0 0;font-size:.95rem;font-style:italic}
+.extras{display:grid;gap:10px;margin-top:24px}
+.extras div{border:2px solid var(--encre);padding:10px 14px}
+.extras b{display:block}
+section.infos{margin:36px 0;text-align:center}
+section.infos h2{font:400 2rem var(--slab);margin:0 0 12px}
+.horaires{list-style:none;padding:0;margin:0 0 16px}
+.horaires li{padding:4px 0}
+.horaires span{color:#ff8b92;font-weight:700}
+.btn{display:inline-block;background:var(--vert);color:#fff;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:999px;margin:6px}
+.fermes{font-weight:700}
+footer{text-align:center;padding:10px 16px 30px;font-size:.9rem;opacity:.8}
+.call{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));background:var(--vert);color:#fff;font-weight:700;text-decoration:none;padding:14px 24px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.5);z-index:5}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="tri"></div>
+<header>
+  <h1><img src="images/logo.jpg" alt="La Divina" width="249" height="187"></h1>
+  <p>Pizzas cuites au feu de bois, à emporter ou en terrasse à Chevreuse.</p>
+  <nav><a href="#carte">La carte</a><a href="#infos">Horaires et accès</a></nav>
+</header>
+<main>
+  <img class="facade" src="images/facade.jpg" alt="La façade de la pizzeria La Divina à Chevreuse" width="861" height="646">
+  <div id="annonce"></div>
+  <div id="moment"></div>
+  <div id="carte" class="carte"><p>Chargement de la carte…</p></div>
+  <!-- AVIS GOOGLE : colle ici le code du widget -->
+  <section id="avis"></section>
+  <section class="infos" id="infos">
+    <h2>Horaires et accès</h2>
+    <ul class="horaires">
+      <li><span>Mardi à jeudi</span> 11h30 à 13h30 et 18h30 à 21h</li>
+      <li><span>Vendredi</span> 11h30 à 13h30 et 18h30 à 21h30</li>
+      <li><span>Samedi</span> 18h30 à 21h30</li>
+    </ul>
+    <p class="fermes">Fermé le samedi midi, le dimanche et le lundi.</p>
+    <p>La Divina, rond-point Saint-Laurent<br>78460 Chevreuse</p>
+    <a class="btn" href="tel:+33658451799">Appeler le 06 58 45 17 99</a>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=La+Divina+Rond+Point+Saint+Laurent+78460+Chevreuse" rel="noopener">Itinéraire</a>
+  </section>
+</main>
+<footer>Merci de votre visite. Pour toute question sur les allergènes, demandez-nous au comptoir.</footer>
+<a class="call" href="tel:+33658451799">Appelez-nous</a>
+<script>
+const eur=n=>n.toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";
+function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
+function ligne(p){const d=el("div","pizza");d.append(el("h3","",p.nom),el("span","p",eur(p.prix)),el("p","",p.ingredients));return d}
+fetch("menu.json",{cache:"no-store"}).then(r=>r.json()).then(m=>{
+  if(m.message){const a=el("div","annonce",m.message);document.getElementById("annonce").append(a)}
+  const pm=m.pizza_du_moment;
+  if(pm&&pm.actif){const b=el("div","moment");b.append(el("h2","","La pizza du moment"),el("strong","",pm.nom),el("span","",pm.description),el("div","prix",eur(pm.prix)));document.getElementById("moment").append(b)}
+  const c=document.getElementById("carte");c.replaceChildren();
+  const groupes=[["tomate","Base tomate","","Nos pizzas à la sauce tomate"],["creme","Base crème fraîche","creme","Nos pizzas à la crème fraîche"]];
+  groupes.forEach(([k,t,cl,s])=>{const l=m.pizzas.filter(p=>p.base===k&&p.dispo!==false);if(!l.length)return;c.append(el("h2",cl,t));l.forEach(p=>c.append(ligne(p)))});
+  const ex=el("div","extras");(m.extras||[]).forEach(e=>{const d=el("div");d.append(el("b","",e.nom),el("span","",e.detail));ex.append(d)});c.append(ex);
+}).catch(()=>{document.getElementById("carte").replaceChildren(el("p","","La carte ne s'affiche pas pour le moment. Appelez-nous au 06 58 45 17 99."))});
+</script>
+</body>
+</html>
