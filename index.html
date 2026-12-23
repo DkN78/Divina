@@ -141,7 +141,7 @@ let pizzas=[],filtre="toutes";
 const F=[["toutes","Toutes"],["tomate","Base tomate"],["creme","Base crème"],["special","Les spéciales"]];
 function liste(){
   const L=$("liste");L.replaceChildren();
-  pizzas.filter(p=>p.dispo!==false&&(filtre==="toutes"||p.base===filtre||(filtre==="special"&&(p.special||p.maison)))).forEach(p=>{
+  pizzas.filter(p=>p.dispo!==false&&(filtre==="toutes"||p.base===filtre||(filtre==="special"&&p.special))).forEach(p=>{
     const d=el("div","item"),h=el("h3","",p.nom);
     if(p.maison)h.append(el("span","maison","★ MAISON"));
     d.append(h,el("span","px",eur(p.prix)),el("p","",p.ingredients));L.append(d)});
