@@ -52,7 +52,7 @@
   {
    "nom": "Napolitaine",
    "base": "tomate",
-   "ingredients": "Tomate, mozzarella di bufala, basilic frais, filet d'huile d'olive",
+   "ingredients": "Tomate, burrata, basilic frais, filet d'huile d'olive",
    "prix": 13.5,
    "dispo": true,
    "special": true
@@ -90,12 +90,13 @@
    "base": "tomate",
    "ingredients": "Tomate, jambon italien, copeaux de parmigiano, basilic frais, filet d'huile d'olive",
    "prix": 14.5,
-   "dispo": true
+   "dispo": true,
+   "special": true
   },
   {
    "nom": "La Divina",
    "base": "tomate",
-   "ingredients": "Tomate, mozzarella, chorizo, échalote, œuf, crème fraîche",
+   "ingredients": "Tomate, mozzarella, spianata, échalote, œuf, crème fraîche",
    "prix": 14,
    "dispo": true,
    "maison": true
@@ -117,10 +118,9 @@
   {
    "nom": "Venezia",
    "base": "tomate",
-   "ingredients": "Tomate, mozzarella, viande hachée, merguez, chorizo, œuf",
+   "ingredients": "Tomate, mozzarella, viande hachée, merguez, spianata, œuf",
    "prix": 16,
-   "dispo": true,
-   "special": true
+   "dispo": true
   },
   {
    "nom": "Roma",
@@ -143,16 +143,14 @@
    "base": "creme",
    "ingredients": "Crème fraîche, mozzarella, saumon",
    "prix": 14.5,
-   "dispo": true,
-   "special": true
+   "dispo": true
   },
   {
    "nom": "Tartiflette",
    "base": "creme",
    "ingredients": "Crème fraîche, oignons, lardons, pommes de terre, reblochon",
    "prix": 15,
-   "dispo": true,
-   "special": true
+   "dispo": true
   },
   {
    "nom": "Chèvre miel",
@@ -187,7 +185,7 @@
  "extras": [
   {
    "nom": "Suppléments à 1,50 €",
-   "detail": "Œuf, légumes suivant arrivage"
+   "detail": "Œuf, légumes"
   },
   {
    "nom": "Suppléments à 2,50 €",

@@ -36,6 +36,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--terra);outline-offs
 .moment h2{font:700 clamp(2.6rem,12vw,4.2rem)/1 var(--titre);text-transform:uppercase;margin:0}
 .moment p{margin:8px 0 4px;font-size:1.1rem}
 .moment .px{font:700 2rem var(--titre)}
+.avis{background:var(--or);padding:48px 20px}
+.avis .sur{color:var(--nuit)}
+.avis h2.g em{color:var(--terra)}
+.avis p{max-width:40ch}
 .annonce{background:var(--terra);color:#fff;font-weight:700;padding:14px 20px}
 section.clair{padding:56px 20px}
 h2.g{font-size:clamp(2.6rem,11vw,4.2rem);margin:0 0 20px}
@@ -61,7 +65,7 @@ h2.g em{font-style:normal;color:var(--terra)}
 .lien{display:inline-block;font:700 .95rem var(--texte);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-bottom:4px solid var(--terra);padding-bottom:6px}
 footer{background:var(--nuit);color:#c9cdc6;padding:30px 20px;font-size:.9rem}
 .cmd{position:fixed;left:16px;right:16px;bottom:max(14px,env(safe-area-inset-bottom));z-index:30;background:var(--terra);color:#fff;text-align:center;font:700 1.1rem var(--texte);text-decoration:none;padding:18px;border-radius:4px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
-@media (min-width:760px){.hero,.moment,section.clair,.carte,footer{padding-left:max(20px,calc(50% - 360px));padding-right:max(20px,calc(50% - 360px))}header{padding-left:max(20px,calc(50% - 360px));padding-right:max(20px,calc(50% - 360px))}}
+@media (min-width:760px){.hero,.moment,.avis,section.clair,.carte,footer{padding-left:max(20px,calc(50% - 360px));padding-right:max(20px,calc(50% - 360px))}header{padding-left:max(20px,calc(50% - 360px));padding-right:max(20px,calc(50% - 360px))}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -85,7 +89,7 @@ footer{background:var(--nuit);color:#c9cdc6;padding:30px 20px;font-size:.9rem}
   <p class="sur" style="color:var(--terra)">L'esprit La Divina</p>
   <h2 class="g">Du caractère, du feu et <em>du plaisir.</em></h2>
   <p>Face à la célèbre crêperie Cavrosa, La Divina vous propose depuis plusieurs années des pizzas authentiques, préparées avec soin et cuites au feu de bois, dans la pure tradition italienne.</p>
-  <p>David, passionné par son métier, vous accueille avec le sourire et partage son savoir-faire artisanal, pour le plus grand plaisir de vos papilles. Installez-vous confortablement sur notre terrasse conviviale, ou emportez vos pizzas faites maison pour en profiter chez vous.</p>
+  <p>David, passionné par son métier, vous accueille avec le sourire et partage son savoir-faire artisanal, pour le plus grand plaisir de vos papilles. Installez-vous confortablement sur notre terrasse conviviale pendant l'été. Et toute l'année, emportez vos pizzas faites maison pour en profiter chez vous.</p>
 </section>
 <section class="carte" id="carte">
   <p class="sur">Le plus dur, c'est de choisir</p>
@@ -95,10 +99,16 @@ footer{background:var(--nuit);color:#c9cdc6;padding:30px 20px;font-size:.9rem}
   <div id="liste"><p>Chargement de la carte…</p></div>
   <div class="extras" id="extras"></div>
 </section>
-<!-- AVIS GOOGLE : colle ici le code du widget -->
+<section class="avis" id="avis">
+  <p class="sur">Votre avis compte</p>
+  <h2 class="g">Un régal ? <em>Dites-le nous.</em></h2>
+  <p>Votre avis sur Google nous aide beaucoup et prend une minute.</p>
+  <a class="btn" href="https://g.page/r/CY7y8fMALFnfEBM/review" rel="noopener">Laisser un avis Google</a>
+  <!-- Widget des derniers avis : à coller ici plus tard -->
+</section>
 <section class="clair" id="infos">
   <p class="sur" style="color:var(--terra)">Retrouvez-nous</p>
-  <h2 class="g">À très vite chez <em>La Divina.</em></h2>
+  <h2 class="g">Le four est chaud, <em>on vous attend.</em></h2>
   <p style="font-size:1.15rem;margin:0 0 18px">Rond-point Saint-Laurent<br>78460 Chevreuse</p>
   <a class="lien" href="https://www.google.com/maps/search/?api=1&query=La+Divina+Rond+Point+Saint+Laurent+78460+Chevreuse" rel="noopener">Voir l'itinéraire ↗</a>
   <div class="horaires">
